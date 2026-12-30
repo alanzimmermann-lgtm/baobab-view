@@ -1,4 +1,5 @@
-// Klicktest: prüft mit echten Mausklicks, dass Sprachmenü, Links und Knöpfe erreichbar sind.
+// Klicktest: prüft mit echten Mausklicks, dass Sprachmenü, Links und Knöpfe erreichbar sind,
+// und dass keine offenen Platzhalter sichtbar sind.
 // Aufruf: node tests/klicktest.js   (Exit-Code 1 bei Fehlern)
 const path = require('path');
 const { chromium } = require('playwright');
@@ -36,7 +37,10 @@ async function run(browser, [width, height]) {
   for (const l of ['de', 'en', 'it', 'nl']) {
     bad.push(...await p.evaluate(async l => {
       setLang(l);
-      const out = [], wait = ms => new Promise(r => setTimeout(r, ms));
+      const out = [];
+      const ph = document.body.innerText.match(/\[[A-ZÄÖÜ][^\]]*\]|platzhalter|placeholder|segnaposto/i);
+      if (ph) out.push(`offener Platzhalter (${l}): ${ph[0]}`);
+      const wait = ms => new Promise(r => setTimeout(r, ms));
       const fixed = e => { for (; e; e = e.parentElement) if (getComputedStyle(e).position === 'fixed') return true; return false; };
       for (const e of document.querySelectorAll('a[href],button,summary')) {
         if (fixed(e) || e.closest('.lsl') || !e.checkVisibility({ visibilityProperty: true, opacityProperty: true })) continue;
