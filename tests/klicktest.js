@@ -3,7 +3,15 @@
 // Aufruf: node tests/klicktest.js   (Exit-Code 1 bei Fehlern)
 const path = require('path');
 const { chromium } = require('playwright');
-const URL = 'file://' + path.resolve(__dirname, '..', 'index.html');
+const http = require('http'), fs = require('fs');
+const ROOT = path.resolve(__dirname, '..');
+const MIME = { '.html': 'text/html; charset=utf-8', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.xml': 'text/xml', '.txt': 'text/plain' };
+const server = http.createServer((q, r) => {
+  let f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html';
+  fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(e ? '' : d); });
+});
+let URL;
+const PAGE = { en: '', de: 'de/', it: 'it/', nl: 'nl/' };
 const SIZES = [[1470, 745], [820, 1100], [390, 800]];
 
 async function run(browser, [width, height]) {
@@ -11,8 +19,10 @@ async function run(browser, [width, height]) {
   const ctx = await browser.newContext({ viewport: { width, height }, locale: 'de-DE', reducedMotion: 'reduce' });
   const p = await ctx.newPage();
   p.on('pageerror', e => bad.push('JavaScript-Fehler: ' + e.message));
-  await p.route(/^https?:/, r => r.abort());
-  await p.goto(URL);
+  p.on('response', r => { if (r.status() >= 400) bad.push('Datei fehlt: ' + r.url().replace(URL, '')); });
+  await p.route(u => !u.href.startsWith(URL), r => r.abort());
+  await p.goto(URL); // deutscher Browser landet automatisch auf /de/
+  await p.waitForURL(URL + 'de/').catch(() => bad.push('Automatische Sprachwahl führt nicht nach /de/'));
   await p.waitForTimeout(800);
 
   // 1. Sprachmenü im Kopfbereich und in der mitlaufenden Leiste
@@ -27,7 +37,8 @@ async function run(browser, [width, height]) {
       await p.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
       await p.waitForTimeout(350);
       const o = await w.locator(`[data-l=${l}]`).boundingBox();
-      await p.mouse.click(o.x + o.width / 2, o.y + o.height / 2);
+      await Promise.all([p.waitForNavigation({ waitUntil: 'load', timeout: 5000 }).catch(() => {}), p.mouse.click(o.x + o.width / 2, o.y + o.height / 2)]);
+      await p.waitForTimeout(300);
       const got = await p.evaluate(() => document.documentElement.lang);
       if (got !== l) bad.push(`Sprachmenü ${sel}: Klick auf ${l} ergibt ${got}`);
     }
@@ -35,8 +46,8 @@ async function run(browser, [width, height]) {
 
   // 2. Jeder sichtbare Link und Knopf muss den Klick selbst bekommen, in allen Sprachen
   for (const l of ['de', 'en', 'it', 'nl']) {
+    await p.goto(URL + PAGE[l]); await p.waitForTimeout(400);
     bad.push(...await p.evaluate(async l => {
-      setLang(l);
       const out = [];
       const ph = document.body.innerText.match(/\[[A-ZÄÖÜ][^\]]*\]|platzhalter|placeholder|segnaposto/i);
       if (ph) out.push(`offener Platzhalter (${l}): ${ph[0]}`);
@@ -61,9 +72,10 @@ async function run(browser, [width, height]) {
 }
 
 (async () => {
+  await new Promise(r => server.listen(0, '127.0.0.1', r)); URL = `http://127.0.0.1:${server.address().port}/`;
   const browser = await chromium.launch();
   const bad = (await Promise.all(SIZES.map(s => run(browser, s)))).flat();
-  await browser.close();
+  await browser.close(); server.close();
   if (bad.length) { console.error('FEHLER\n' + [...new Set(bad)].join('\n')); process.exit(1); }
   console.log('OK: Sprachmenü, Links und Knöpfe reagieren in allen Größen und Sprachen.');
 })();

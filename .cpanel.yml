@@ -2,5 +2,6 @@
 deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
-    - /bin/cp index.html $DEPLOYPATH
-    - /bin/cp -R img $DEPLOYPATH
+    - /bin/rm -rf $HOME/public_html/img
+    - /bin/cp index.html sitemap.xml robots.txt .htaccess $DEPLOYPATH
+    - /bin/cp -R de it nl img fonts $DEPLOYPATH

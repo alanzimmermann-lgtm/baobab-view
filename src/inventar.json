@@ -1,0 +1,401 @@
+[
+ [
+  [
+   "Schlafbereich",
+   "Bedroom",
+   "Camera da letto",
+   "Slaapkamer"
+  ],
+  [
+   [
+    "Queensize-Bett",
+    "Queen-size bed",
+    "Letto queen size",
+    "Queensize bed",
+    "1"
+   ],
+   [
+    "Matratze, 8 Zoll",
+    "8-inch mattress",
+    "Materasso da 8 pollici",
+    "Matras van 8 inch",
+    "1"
+   ],
+   [
+    "Moskitonetz",
+    "Mosquito net",
+    "Zanzariera",
+    "Klamboe",
+    "1"
+   ],
+   [
+    "Bettwäsche",
+    "Bed linen",
+    "Biancheria da letto",
+    "Beddengoed",
+    "2 Sets|2 sets|2 set|2 sets"
+   ],
+   [
+    "Tagesdecke",
+    "Bedspread",
+    "Copriletto",
+    "Sprei",
+    "1"
+   ],
+   [
+    "Kissen mit Bezügen",
+    "Pillows and covers",
+    "Cuscini con federe",
+    "Kussens met slopen",
+    "2"
+   ],
+   [
+    "Nachttische",
+    "Bedside tables",
+    "Comodini",
+    "Nachtkastjes",
+    "2"
+   ],
+   [
+    "Bettvorleger",
+    "Bedside mats",
+    "Scendiletto",
+    "Bedkleedjes",
+    "2"
+   ],
+   [
+    "Vorhänge mit Stores",
+    "Curtains with sheers",
+    "Tende con tendine",
+    "Gordijnen met vitrage",
+    "1 Set|1 set|1 set|1 set"
+   ]
+  ]
+ ],
+ [
+  [
+   "Wohnbereich",
+   "Living area",
+   "Zona giorno",
+   "Woonkamer"
+  ],
+  [
+   [
+    "Schlafsofa",
+    "Sofa bed",
+    "Divano letto",
+    "Slaapbank",
+    "1"
+   ],
+   [
+    "Schlafsofa-Matratze, 8 Zoll",
+    "Sofa bed mattress, 8-inch",
+    "Materasso divano letto, 8 pollici",
+    "Matras slaapbank, 8 inch",
+    "1"
+   ],
+   [
+    "Rückenkissen",
+    "Back cushions",
+    "Cuscini schienale",
+    "Rugkussens",
+    "4"
+   ],
+   [
+    "Sofabezüge",
+    "Sofa bed covers",
+    "Fodere divano letto",
+    "Hoezen slaapbank",
+    "2 Sets|2 sets|2 set|2 sets"
+   ],
+   [
+    "Teppich",
+    "Rug",
+    "Tappeto",
+    "Vloerkleed",
+    "1"
+   ],
+   [
+    "TV-Möbel mit Bücherregal",
+    "TV table / bookshelf",
+    "Mobile TV con libreria",
+    "Tv-meubel met boekenkast",
+    "1"
+   ]
+  ]
+ ],
+ [
+  [
+   "Essen & Arbeiten",
+   "Dining & work",
+   "Pranzo & lavoro",
+   "Eten & werken"
+  ],
+  [
+   [
+    "Ess- und Arbeitstisch",
+    "Dining / work table",
+    "Tavolo da pranzo e lavoro",
+    "Eet- en werktafel",
+    "1"
+   ],
+   [
+    "Stühle",
+    "Chairs",
+    "Sedie",
+    "Stoelen",
+    "2"
+   ],
+   [
+    "Teppich",
+    "Rug",
+    "Tappeto",
+    "Vloerkleed",
+    "1"
+   ]
+  ]
+ ],
+ [
+  [
+   "Küche",
+   "Kitchen",
+   "Cucina",
+   "Keuken"
+  ],
+  [
+   [
+    "Kühlschrank",
+    "Fridge",
+    "Frigorifero",
+    "Koelkast",
+    "1"
+   ],
+   [
+    "Mikrowelle",
+    "Microwave",
+    "Microonde",
+    "Magnetron",
+    "1"
+   ],
+   [
+    "Besteck",
+    "Cutlery",
+    "Posate",
+    "Bestek",
+    "6 Sets|6 sets|6 set|6 sets"
+   ],
+   [
+    "Tassen",
+    "Cups",
+    "Tazze",
+    "Kopjes",
+    "6"
+   ],
+   [
+    "Teller",
+    "Dinner plates",
+    "Piatti",
+    "Borden",
+    "6"
+   ],
+   [
+    "Schalen",
+    "Bowls",
+    "Ciotole",
+    "Kommen",
+    "6"
+   ],
+   [
+    "Servierschalen klein",
+    "Serving bowls, small",
+    "Ciotole da portata piccole",
+    "Serveerschalen klein",
+    "2"
+   ],
+   [
+    "Servierschalen groß",
+    "Serving bowls, large",
+    "Ciotole da portata grandi",
+    "Serveerschalen groot",
+    "2"
+   ],
+   [
+    "Wassergläser",
+    "Water glasses",
+    "Bicchieri",
+    "Waterglazen",
+    "6"
+   ],
+   [
+    "Kaffeemaschine",
+    "Coffee maker",
+    "Macchina da caffè",
+    "Koffiezetapparaat",
+    "1"
+   ],
+   [
+    "Wasserkocher",
+    "Kettle",
+    "Bollitore",
+    "Waterkoker",
+    "1"
+   ],
+   [
+    "Sandwichmaker",
+    "Sandwich maker",
+    "Tostiera",
+    "Tosti-ijzer",
+    "1"
+   ],
+   [
+    "Airfryer",
+    "Air fryer",
+    "Friggitrice ad aria",
+    "Airfryer",
+    "1"
+   ],
+   [
+    "Pfanne",
+    "Pan",
+    "Padella",
+    "Koekenpan",
+    "1"
+   ],
+   [
+    "Kochtöpfe mit Deckel (S, M, L)",
+    "Cooking pots with lids (S, M, L)",
+    "Pentole con coperchio (S, M, L)",
+    "Kookpannen met deksel (S, M, L)",
+    "3"
+   ],
+   [
+    "Küchenhelfer-Set",
+    "Cooking spatula set",
+    "Set di utensili da cucina",
+    "Set keukengerei",
+    "1"
+   ],
+   [
+    "Servierlöffel",
+    "Serving spoons",
+    "Cucchiai da portata",
+    "Opscheplepels",
+    "2"
+   ],
+   [
+    "Serviertabletts",
+    "Serving trays",
+    "Vassoi",
+    "Dienbladen",
+    "2"
+   ],
+   [
+    "Gasflasche 13 kg",
+    "13 kg gas cylinder",
+    "Bombola del gas 13 kg",
+    "Gasfles 13 kg",
+    "1"
+   ],
+   [
+    "Küchenmatte",
+    "Kitchen mat",
+    "Tappetino da cucina",
+    "Keukenmat",
+    "1"
+   ]
+  ]
+ ],
+ [
+  [
+   "Bad",
+   "Bathroom",
+   "Bagno",
+   "Badkamer"
+  ],
+  [
+   [
+    "Badvorleger",
+    "Bath mats",
+    "Tappetini da bagno",
+    "Badmatten",
+    "2"
+   ],
+   [
+    "Badetücher",
+    "Bath towels",
+    "Asciugamani da bagno",
+    "Badhanddoeken",
+    "4"
+   ],
+   [
+    "Pool-Handtücher",
+    "Pool towels",
+    "Teli piscina",
+    "Zwembadhanddoeken",
+    "2"
+   ]
+  ]
+ ],
+ [
+  [
+   "Balkon",
+   "Balcony",
+   "Balcone",
+   "Balkon"
+  ],
+  [
+   [
+    "Schlafsofa mit 8-Zoll-Matratze",
+    "Sofa bed with 8-inch mattress",
+    "Divano letto con materasso da 8 pollici",
+    "Slaapbank met matras van 8 inch",
+    "1"
+   ],
+   [
+    "Rückenkissen",
+    "Back cushions",
+    "Cuscini schienale",
+    "Rugkussens",
+    "4"
+   ],
+   [
+    "Sofabezüge",
+    "Sofa bed covers",
+    "Fodere divano letto",
+    "Hoezen slaapbank",
+    "2 Sets|2 sets|2 set|2 sets"
+   ],
+   [
+    "Teppich",
+    "Rug",
+    "Tappeto",
+    "Vloerkleed",
+    "1"
+   ],
+   [
+    "Couchtisch",
+    "Coffee table",
+    "Tavolino",
+    "Salontafel",
+    "1"
+   ]
+  ]
+ ],
+ [
+  [
+   "Allgemein",
+   "General",
+   "Generale",
+   "Algemeen"
+  ],
+  [
+   [
+    "Mülleimer Küche und Bad",
+    "Kitchen and bathroom bins",
+    "Pattumiere cucina e bagno",
+    "Afvalbakken keuken en badkamer",
+    "2"
+   ]
+  ]
+ ]
+]

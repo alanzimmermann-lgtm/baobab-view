@@ -1,0 +1,123 @@
+{
+"stimmung-pool": {
+"w": 1600,
+"h": 893,
+"s": 1
+},
+"anlage-front": {
+"w": 1600,
+"h": 900,
+"s": 1
+},
+"anlage-seite": {
+"w": 800,
+"h": 450
+},
+"dach-solar": {
+"w": 800,
+"h": 450
+},
+"bau-aussen": {
+"w": 1600,
+"h": 1200,
+"s": 1
+},
+"bau-innen": {
+"w": 906,
+"h": 1008
+},
+"bau-strasse-2": {
+"w": 1281,
+"h": 961,
+"s": 1
+},
+"foto-badtuer": {
+"w": 561,
+"h": 778
+},
+"foto-essen": {
+"w": 593,
+"h": 593
+},
+"foto-flur": {
+"w": 593,
+"h": 593
+},
+"foto-kochfeld": {
+"w": 564,
+"h": 778
+},
+"foto-kueche": {
+"w": 593,
+"h": 593
+},
+"foto-schlafen": {
+"w": 595,
+"h": 593
+},
+"foto-spuele": {
+"w": 564,
+"h": 778
+},
+"foto-tor-1": {
+"w": 729,
+"h": 900
+},
+"foto-tor-2": {
+"w": 791,
+"h": 900
+},
+"foto-tuer": {
+"w": 595,
+"h": 593
+},
+"gym-cardio": {
+"w": 1600,
+"h": 900,
+"s": 1
+},
+"gym-hanteln": {
+"w": 800,
+"h": 450
+},
+"gym-raum": {
+"w": 800,
+"h": 450
+},
+"innen-bad": {
+"w": 620,
+"h": 500
+},
+"innen-essen": {
+"w": 614,
+"h": 612
+},
+"innen-flur-balkon": {
+"w": 614,
+"h": 612
+},
+"innen-kueche": {
+"w": 614,
+"h": 612
+},
+"innen-wohnen": {
+"w": 820,
+"h": 460
+},
+"lage-beachbar": {
+"w": 400,
+"h": 300
+},
+"lage-segeln": {
+"w": 400,
+"h": 300
+},
+"lage-strand": {
+"w": 400,
+"h": 300
+},
+"lage-sundowner": {
+"w": 400,
+"h": 300
+}
+}
